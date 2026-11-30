@@ -25,13 +25,14 @@ def test_start_page(playwright:Playwright):
 
     # adding Item to cart
     #grabbing the text
-    cartpage = dashboardPage.addingItemtoCart()
+    dashboardPage.addingItemtoCart()
 
     #checking out
-    cartpage.checkingOutitem()
+    cartPage= CartPage(page)
+    cartPage.checkingOutitem()
 
     #order confirmation
-    # cartPage.orderConfirmationMsg()
+    cartPage.orderConfirmationMsg()
 
     #verify order id
 

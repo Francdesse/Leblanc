@@ -46,3 +46,59 @@
 #     else:
 #         print(i, "odd")
 
+#Memorie Refresh 11.30.26
+#printing hello world!
+print("hello world!")
+
+#printing a list []
+# a = [1,-6,"a",2.5]
+# print(a)
+# print(a[0])
+# print(a[::2])
+# print(a[::-2])
+# print(a[::3])
+
+# changing something from the list
+# a = [1,-6,"a",2.5]
+# b= [-33, 12,.19]
+# a.append(33)
+# print(a)
+# # to remove something from the list
+# a.remove(33)
+# print(a)
+# print(a+b)
+
+#Tuple () - data/numbers that cannot be CHANGE
+a = (5.9, 33, 'College')
+height, age, occupation = a
+print(f'Johny is {age} years old,currently in {occupation} with a {height} height.')
+
+#dictionary- great for structuring data {}
+# students = {
+#     "name": "jack",
+#     "age": 29,
+#     "status": True
+# }
+# # print(students)
+# # print(students["name"])
+# # print(students["age"])
+# # print(students["status"])
+# #updating jack's status to innactive
+# students["status"] = False
+# students["email"] = "jack.testing@yahoo.com"
+# print(students)
+# print(students["name"])
+# print(students["age"])
+# print(students["status"])
+#
+# if "email" in students:
+#     print(students["email"])
+
+# set- they are like list but they don't print out duplicates(if they are written the same way) {}
+fruits = {"Apple", "orange", "pair", "orange", "apple"}
+print(fruits)
+
+if "pair" in fruits:
+    print('true')
+else:
+    print('false')
