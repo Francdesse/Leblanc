@@ -95,10 +95,45 @@ print(f'Johny is {age} years old,currently in {occupation} with a {height} heigh
 #     print(students["email"])
 
 # set- they are like list but they don't print out duplicates(if they are written the same way) {}
-fruits = {"Apple", "orange", "pair", "orange", "apple"}
-print(fruits)
+# fruits = {"Apple", "orange", "pair", "orange", "apple"}
+# print(fruits)
+#
+# if "pair" in fruits:
+#     print('true')
+# else:
+#     print('false')
 
-if "pair" in fruits:
-    print('true')
-else:
-    print('false')
+#12/1/26
+#Write a script that prints every other number from 1 to 20, starting with 1.
+
+# for i in range(1,20):
+#     if i % 2 != 0:
+#         print(i)
+
+# #Loop through the list and create a new list called evens that only contains the even numbers.
+# nums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+#
+# nums2 = []
+# for i in nums:
+#     if i % 2 == 0:
+#         nums2.append(i)
+# print(nums2)
+
+"""
+Exercise 3: The "Sum" Function 🧮
+Goal: Practice def, loops, and variables.
+
+Write a function called sum_of_odds(numbers) that:
+
+Takes a list of numbers as an argument.
+Uses a loop to find all the odd numbers.
+Returns the total sum of those odd numbers.
+"""
+
+numb =[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+sum = 0
+for i in numb:
+    if i % 2 != 0:
+        sum =  sum + i
+print(f'The sum of odd numbers is {sum}')
+
