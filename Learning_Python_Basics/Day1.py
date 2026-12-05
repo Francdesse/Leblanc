@@ -68,10 +68,10 @@ print("hello world!")
 # print(a)
 # print(a+b)
 
-#Tuple () - data/numbers that cannot be CHANGE
-a = (5.9, 33, 'College')
-height, age, occupation = a
-print(f'Johny is {age} years old,currently in {occupation} with a {height} height.')
+# #Tuple () - data/numbers that cannot be CHANGE
+# a = (5.9, 33, 'College')
+# height, age, occupation = a
+# print(f'Johny is {age} years old,currently in {occupation} with a {height} height.')
 
 #dictionary- great for structuring data {}
 # students = {
@@ -130,10 +130,15 @@ Uses a loop to find all the odd numbers.
 Returns the total sum of those odd numbers.
 """
 
-numb =[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
-sum = 0
-for i in numb:
-    if i % 2 != 0:
-        sum =  sum + i
-print(f'The sum of odd numbers is {sum}')
 
+def sum_of_odds(numb):
+    sum = 0
+    for i in numb:
+        if i % 2 != 0:
+            sum =  sum + i
+    #return sum
+    print(f'The sum is: {sum}')
+
+numb =[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+result = sum_of_odds(numb)
